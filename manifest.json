@@ -1,0 +1,35 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Nullager",
+    "description": "Tag-driven villager AI freezer for Minecraft Bedrock §7v1.0.0",
+    "uuid": "21c203e4-f4c9-42e3-a5d2-d3b86be636fc",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "4a4976ab-0e54-4612-b006-6c255460ce97",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "9d05fa46-5330-4dee-a7ef-1e74f10e24a9",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.2.0"
+    }
+  ],
+  "metadata": {
+    "authors": ["xiaoyueyoqwq"],
+    "url": "https://github.com/xiaoyueyoqwq/Nullager",
+    "product_type": "addon"
+  }
+}

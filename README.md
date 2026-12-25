@@ -96,3 +96,7 @@ Nullager/
 ├── README.md
 └── README.zh-CN.md
 ```
+
+## License
+
+Licensed under the **MIT + No Capture License** — `MITNC-1.1`, SPDX identifier `LicenseRef-MITNC-1.1`. See [LICENSE](LICENSE) for full terms.

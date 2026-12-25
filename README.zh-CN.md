@@ -96,3 +96,7 @@ Nullager/
 ├── README.md
 └── README.zh-CN.md
 ```
+
+## 许可协议
+
+本项目采用 **MIT + No Capture License**，版本 `MITNC-1.1`，SPDX 标识 `LicenseRef-MITNC-1.1`。完整条款见 [LICENSE](LICENSE)。
